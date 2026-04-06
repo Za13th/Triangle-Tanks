@@ -13,4 +13,6 @@ Key Technical Features:
 - Has a working game loop without the use of modern game engines.
 - Contains a BFS-based AI system for pathfinding and a finite state machine for AI states.
 
+
+Project already contains a built executable file. 
 Trailer/Gameplay Video Link: https://drive.google.com/file/d/137MOhlggh9CaAHb_RyTDqL1madCbZjHd/view?usp=sharing
